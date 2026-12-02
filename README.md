@@ -10,11 +10,11 @@
   - [Account Lockout](https://github.com/loicg191-G/Account-Lockout)
   - [Observing Logs](https://github.com/loicg191-G/Observing-Logs)
   - [Resolving DNS Issues](https://github.com/loicg191-G/Solving-DNS-issues)
-- <b>Microsoft 365
-  - [New User Onboarding]
-  - [User Offboarding]
-  - [MFA Enforcement]
-  - [Conditional Access]
+- **Microsoft 365**
+  - [New User Onboarding](https://github.com/loicg191-G/New-User-Onboarding.git)
+  - [User Offboarding](https://github.com/loicg191-G/User-Offboarding.git)
+  - [MFA Enforcement](https://github.com/loicg191-G/MFA-Enforcement.git)
+  - [Conditional Access](https://github.com/loicg191-G/Conditional-Access.git)
 <h2>🤳Connect with me:</h2>
 
 [<img align="left" alt="Loic | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
