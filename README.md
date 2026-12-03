@@ -13,8 +13,8 @@
 - **Microsoft 365**
   - [New User Onboarding](https://github.com/loicg191-G/New-User-Onboarding.git)
   - [User Offboarding](https://github.com/loicg191-G/User-Offboarding.git)
-  - [MFA Enforcement](https://github.com/loicg191-G/MFA-Enforcement.git)
-  - [Conditional Access](https://github.com/loicg191-G/Conditional-Access.git)
+  - [MFA Enforcement](https://github.com/loicg191-G/MFA-Enforcement.git) (in progress)
+  - [Conditional Access](https://github.com/loicg191-G/Conditional-Access.git) (in progress)
 <h2>🤳Connect with me:</h2>
 
 [<img align="left" alt="Loic | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
