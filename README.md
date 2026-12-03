@@ -15,7 +15,7 @@
   - [User Offboarding](https://github.com/loicg191-G/User-Offboarding.git)
   - [MFA Enforcement](https://github.com/loicg191-G/MFA-Enforcement.git) (in progress)
   - [Conditional Access](https://github.com/loicg191-G/Conditional-Access.git) (in progress)
-- **Common Issues & Support Guide**
+- **Common Issues & Support Guide** (in progress)
   - [Printer Troubleshooting & Support Guide](https://github.com/loicg191-G/Printer-Troubleshooting-&-Support-Guide.git)
 <h2>🤳Connect with me:</h2>
 
