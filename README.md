@@ -16,6 +16,7 @@
   - [MFA Enforcement](https://github.com/loicg191-G/MFA-Enforcement.git) (in progress)
   - [Conditional Access](https://github.com/loicg191-G/Conditional-Access.git) (in progress)
 - **Common Issues & Support Guide**
+  - [Printer Troubleshooting & Support Guide](https://github.com/loicg191-G/Printer-Troubleshooting-&-Support-Guide.git)
 <h2>🤳Connect with me:</h2>
 
 [<img align="left" alt="Loic | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
